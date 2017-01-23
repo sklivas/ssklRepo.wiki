@@ -8,7 +8,7 @@ This API is authenticated using OAuth2 over HTTPS. Any requests over plain HTTP 
 The base URL of the API is https://vivapayments.com/api/smartmoney
 
 ### JSON Bodies
-All POST, PUT, PATCH requests are JSON encoded and must have have content type of application/json, or the API will return a 415 Unsupported Media Type status code.
+All POST, PUT requests are JSON encoded and must have have content type of application/json, or the API will return a 415 Unsupported Media Type status code.
 
 ### HTTP Verbs
 We use standard HTTP verbs to indicate intent of a request:
