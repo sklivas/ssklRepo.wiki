@@ -6,6 +6,11 @@
 ### Parameters
 * createRequest json object
 
+Parameter |Type | Mandatory | Default | Description
+------------ | ------------ | ------------ | ------------ | ------------
+type | String | N | Prepaid | * Prepaid : The Smart Money will be paid on Create * PostPaid : The Smart Money will be paid on Redemption (Only Merchants that have a specific role will be able to create * SmartMoney codes that allow their wallet to be debited on Redeem.)* OrderPaid:  An OrderCode is created and SmartMoney codes will be activated when paid.
+type | String | N | Prepaid | Descr
+type | String | N | Prepaid | Descr
 
 ## Response Information
 * createResponse json object
