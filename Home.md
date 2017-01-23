@@ -21,6 +21,7 @@ We use standard HTTP verbs to indicate intent of a request:
 All response bodies are JSON encoded.
 
 A single resource is represented as a JSON object:
+`asdasdasdasdasd`
 `
 {
   "field1": "value",
