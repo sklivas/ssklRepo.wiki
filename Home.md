@@ -49,5 +49,9 @@ Timestamps are in UTC and formatted as ISO8601.
 
 Unset fields will be represented as a null instead of not being present. If the field is an array, it will be represented as an empty array - ie [].
 ### HTTP Status Codes
+We use HTTP status codes to indicate success or failure of a request.
+
+Success codes:
+* `200 OK` - Request succeeded. Response included
 
 ### Errors
