@@ -6,7 +6,7 @@ quantity|int|N|1|The quantity of Smart Money Objects to create
 description|string|Y||A description for the SmartMoney code. It will appear in the wallet transaction description field upon redeem
 escrowAgent|string(GUID)|N||The Merchant ID that may act as an Escrow Agent. If this attribute is not null, the SmartMoney Code will require a release action before it can be redeemed.
 tags|string|N||Comma delimited list of tags
-validationRules|Object(validation)|N||Validation Rules that apply on smart money redeem
+validationRules|Object([validation](Definitions#validation))|N||Validation Rules that apply on smart money redeem
 
 ***
 
