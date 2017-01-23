@@ -1,1 +1,1 @@
-# SmortMoney
+# SmartMoney
