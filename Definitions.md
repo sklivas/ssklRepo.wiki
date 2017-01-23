@@ -1,3 +1,15 @@
+# CreateSmartMoney
+Parameter |Type | Mandatory | Default | Description
+------------ | ------------ | ------------ | ------------ | ------------
+amount|int|Y||The amount of each Smart Money in cents (amount in euros x 100). 
+quantity|int|N|1|The quantity of Smart Money Objects to create
+description|string|Y||A description for the SmartMoney code. It will appear in the wallet transaction description field upon redeem
+escrowAgent|string(GUID)|N||The Merchant ID that may act as an Escrow Agent. If this attribute is not null, the SmartMoney Code will require a release action before it can be redeemed.
+tags|string|N||Comma delimited list of tags
+validationRules|Object(validation)|N||Validation Rules that apply on smart money redeem
+
+***
+
 # SmartMoney
 Parameter |Type | Mandatory | Default | Description
 ------------ | ------------ | ------------ | ------------ | ------------
@@ -11,3 +23,20 @@ escrowAgent|string(GUID)|N||The Merchant ID that may act as an Escrow Agent. If 
 escrowStatus|string|N||Locked,Unlocked
 tags|string|N||Comma delimited list of tags
 validationRules|Object(validation)|N||Validation Rules that apply on smart money redeem
+
+
+***
+# Validation
+Parameter |Type | Mandatory | Default | Description
+------------ | ------------ | ------------ | ------------ | ------------
+validFrom|string(UTC datetime)|N|Now()|Starting Date that the Smart Money can be redeemed.UTC
+validTo|string(UTC datetime)|N|validFrom+6 months|End Date that the Smart Money can be redeemed.UTC
+days|Collection(int)|N|ALL|MONDAY, TUESDAY... etc. A SmartMoney code can be redeemed on these days. Multiple values allowed
+redeemAllowedTimeFrom|string(UTC datetime)|N||Start Time in UTC that Smart Money can be redeemed
+redeemAllowedTimeTo|string(UTC datetime)|N||End Time in UTC that Smart Money can be redeemed
+merchantCategories|Collection(string)|N||Comma delimited list of MCCs that a smart money code can be redeemed. If this attribute is not null, a SmartMoney code cannot be redeemed in a personal wallet. Makis Antypas Should it be derived from the assigned MerchantIDs? Nikiforos Ouranos Both attributes are optional. If No Target Mercnants are specified, this parameter allows a SM Code to be redeemed to every merchant of a specific (or multiple) category ie Gas Stations, Restaurants etc
+forProducts|Collection(String)|N||List of Product SKUs (Merchant specific). It will be validated upon redeem.
+allowedTo|Object(RedeemAllowType)|N||Multiple values of the following types: MerchantVat, MerchantID, PersonID, WalletID, MobileNumber that will set rules for valid accounts that a SmartMoney code can be redeemed.
+location|Object(GeoFence)|N||X, Y and Radius (in meters). Geo location attributes that a smart money code can be redeemed.
+
+
