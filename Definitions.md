@@ -40,3 +40,33 @@ allowedTo|Object(RedeemAllowType)|N||Multiple values of the following types: Mer
 location|Object(GeoFence)|N||X, Y and Radius (in meters). Geo location attributes that a smart money code can be redeemed.
 
 
+***
+#RedeemAllowType
+Parameter |Type | Mandatory | Default | Description
+------------ | ------------ | ------------ | ------------ | ------------
+merchantVat|Collection(string)|N|| List of Merchant Vat
+merchantId|Collection(GUID)|N||List of Merchant GUID
+personId|Collection(GUID)|N||List of Persons ID
+walletId|Collection(long)|N||List of Wallet ID
+mobileNumber|Collection(string)|N||List of Mobile
+
+
+***
+
+#GeoFence
+Parameter |Type | Mandatory | Default | Description
+------------ | ------------ | ------------ | ------------ | ------------
+centreLatitude|number|N||Latitude of GeoFence centre
+centreLongitude|number|N||Longitude of GeoFence centre
+radius|int|N||Radious of GeoFence in meters
+
+***
+
+#RedeemFee
+Parameter |Type | Mandatory | Default | Description
+------------ | ------------ | ------------ | ------------ | ------------
+percent|int|N||A percentage of the SmartMoney's value that should be transferred as Fee (with a separate wallet to wallet transfer) from the target Wallet, to the Merchant that requested the redemption.
+amount|int|N||An amount that should be transferred as Fee (with a separate wallet to wallet transfer) from the target Wallet, to the Merchant that requested the redemption. The amount must always be less than the SmartMoney value.
+cap|int|N|If set, then the sum of FeePercent + FeeAmount should not exceed this value
+minimum|int|N||If set, then the sum of FeePercent + FeeAmount must be at least equal to this value
+destinationWalletId|long|N||If fees are set, this attribute specifies the Merchant's Walled ID that the amount should be credited to. If not set, the fee amount should be credited to the Merchant's default Wallet
