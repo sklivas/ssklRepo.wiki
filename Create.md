@@ -1,5 +1,7 @@
 ## Request Information
-
+>POST /smartmoney
+### Parameters
+* 
 ###Sample Request
 
 
