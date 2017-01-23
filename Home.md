@@ -63,3 +63,9 @@ Success codes:
 * 415 Unsupported Media Type - POST/PUT/PATCH request occurred without a application/json content type
 * 422 Unprocessable Entry - A request to modify or create a resource failed due to a validation error
 * 500, 501, 502, 503, etc - An internal server error occured
+
+## Create
+## Redeem
+## Lookup
+## Release
+## Cancel
