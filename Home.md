@@ -55,3 +55,10 @@ Success codes:
 * `200 OK` - Request succeeded. Response included
 
 ### Errors
+* 400 Bad Request - Could not parse request
+* 401 Unauthorized - No authentication credentials provided or authentication failed
+* 403 Forbidden - Authenticated user does not have access
+* 404 Not Found - Resource not found
+* 415 Unsupported Media Type - POST/PUT/PATCH request occurred without a application/json content type
+* 422 Unprocessable Entry - A request to modify or create a resource failed due to a validation error
+* 500, 501, 502, 503, etc - An internal server error occured
