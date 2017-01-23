@@ -3,7 +3,7 @@
 ## Introduction
 
 ## Authentication
-This API is authenticated using HTTP Basic Auth over HTTPS. Any requests over plain HTTP will fail.
+This API is authenticated using OAuth2 over HTTPS. Any requests over plain HTTP will fail.
 ## Requests
 The base URL of the API is https://vivapayments.com/api/smartmoney
 
