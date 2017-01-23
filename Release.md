@@ -9,3 +9,9 @@ releaseRequest Object
 Parameter |Type | Mandatory | Default | Description
 ------------ | ------------ | ------------ | ------------ | ------------
 smartMoneyCode|long|Y||The Unique 16digit Code
+
+### Sample Request
+```
+{smartMoneyCode:""}
+```
+### Sample Response
