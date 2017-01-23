@@ -1,9 +1,120 @@
+**Note**: You need to specifically be granted access to this API call
 ## Request Information
 >POST /smartmoney
-### Parameters
-* 
-###Sample Request
+* apllication/json
 
+### Parameters
+* createRequest json object
+
+
+## Response Information
+* createResponse json object
+
+###Sample Request
+```
+{
+  "type": "OrderPaid",
+  "smartMoney": [
+    {
+      "amount": 1458,
+      "quantity": 1,
+      "description": "Transfer Money to Burger Place",
+      "validationRules": {
+        "validFrom": "2017-01-18",
+        "validTo": "2017-01-19",
+        "days": [],
+        "allowedTo": {
+          "walletID": [
+            2164654565
+          ]
+        },
+      }
+    },
+    {
+      "amount": 655,
+      "quantity": 1,
+      "description": "Transfer Money to Pizza Place",
+      "validationRules": {
+        "validFrom": "2017-01-18",
+        "validTo": "2017-01-19",
+        "days": [],
+        "allowedTo": {
+          "walletID": [
+            64562168452
+          ]
+        },
+      }
+    }
+  ]
+}
+```
 
 ###Sample Response
-**Note**: You need to specifically be granted access to this API call
+```
+{
+  "smartMoney": [
+    {
+      "smartMoneyCode": 5828573445003788,
+      "amount": 1458,
+      "type": "OrderPaid",
+      "description": "Transfer Money to Burger Place",
+      "escrowAgent": null,
+      "escrowStatus": "Unlocked",
+      "tags": null,
+      "validationRules": {
+        "validFrom": "2017-01-18T00:00:00",
+        "validTo": "2017-01-19T00:00:00",
+        "days": [],
+        "redeemAllowedTimeFrom": null,
+        "redeemAllowedTimeTo": null,
+        "merchantCategories": null,
+        "forProducts": null,
+        "allowedTo": {
+          "merchantVat": null,
+          "merchantID": null,
+          "personID": null,
+          "walletID": [
+            2164654565
+          ],
+          "mobileNumber": null
+        },
+        "location": null
+      },
+      "status": "AwaitingPayment",
+      "currency": "EUR"
+    },
+    {
+      "smartMoneyCode": 7484687425465478,
+      "amount": 655,
+      "type": "OrderPaid",
+      "description": "Transfer Money to Pizza Place",
+      "escrowAgent": null,
+      "escrowStatus": "Unlocked",
+      "tags": null,
+      "validationRules": {
+        "validFrom": "2017-01-18T00:00:00",
+        "validTo": "2017-01-19T00:00:00",
+        "days": [],
+        "redeemAllowedTimeFrom": null,
+        "redeemAllowedTimeTo": null,
+        "merchantCategories": null,
+        "forProducts": null,
+        "allowedTo": {
+          "merchantVat": null,
+          "merchantID": null,
+          "personID": null,
+          "walletID": [
+            64562168452
+          ],
+          "mobileNumber": null
+        },
+        "location": null
+      },
+      "status": "AwaitingPayment",
+      "currency": "EUR"
+    }
+  ],
+  "orderCode": 6828383415,
+  "requestId": "5828573445"
+}
+```
