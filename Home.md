@@ -17,10 +17,36 @@ We use standard HTTP verbs to indicate intent of a request:
 * PUT - To set a resource
 * DELETE - To delete a resource
 
-### Limited HTTP Clients
-
 ## Responses
+All response bodies are JSON encoded.
 
+A single resource is represented as a JSON object:
+`
+{
+  "field1": "value",
+  "field2": true,
+  "field3": []
+}
+
+`
+
+A collection of resources is represented as a JSON array of objects:
+
+[
+  {
+    "field1": "value",
+    "field2": true,
+    "field3": []
+  },
+  {
+    "field1": "another value",
+    "field2": false,
+    "field3": []
+  }
+]
+Timestamps are in UTC and formatted as ISO8601.
+
+Unset fields will be represented as a null instead of not being present. If the field is an array, it will be represented as an empty array - ie [].
 ### HTTP Status Codes
 
 ### Errors
