@@ -36,8 +36,8 @@ redeemAllowedTimeFrom|string(UTC datetime)|N||Start Time in UTC that Smart Money
 redeemAllowedTimeTo|string(UTC datetime)|N||End Time in UTC that Smart Money can be redeemed
 merchantCategories|Collection(string)|N||Comma delimited list of MCCs that a smart money code can be redeemed. If this attribute is not null, a SmartMoney code cannot be redeemed in a personal wallet. Makis Antypas Should it be derived from the assigned MerchantIDs? Nikiforos Ouranos Both attributes are optional. If No Target Mercnants are specified, this parameter allows a SM Code to be redeemed to every merchant of a specific (or multiple) category ie Gas Stations, Restaurants etc
 forProducts|Collection(String)|N||List of Product SKUs (Merchant specific). It will be validated upon redeem.
-allowedTo|Object([redeemAllowType](Definitions#RedeemAllowType))|N||Multiple values of the following types: MerchantVat, MerchantID, PersonID, WalletID, MobileNumber that will set rules for valid accounts that a SmartMoney code can be redeemed.
-location|Object(GeoFence)|N||X, Y and Radius (in meters). Geo location attributes that a smart money code can be redeemed.
+allowedTo|Object([redeemAllowType](Definitions#redeemallowtype))|N||Multiple values of the following types: MerchantVat, MerchantID, PersonID, WalletID, MobileNumber that will set rules for valid accounts that a SmartMoney code can be redeemed.
+location|Object([geoFence](Definitions#geofence))|N||X, Y and Radius (in meters). Geo location attributes that a smart money code can be redeemed.
 
 
 ***
