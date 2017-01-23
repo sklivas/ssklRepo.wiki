@@ -67,9 +67,9 @@ Success codes:
 ### Download swagger 2 api definition  
 
 ***
-## Operations
-* ## Create
-## Redeem
-## Lookup
-## Release
-## Cancel
+## API Operations
+* Create
+* Redeem
+* Lookup
+* Release
+* Cancel
