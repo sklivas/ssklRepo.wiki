@@ -2,3 +2,10 @@
 ## Request Information
 >PUT /smartmoney
 * apllication/json
+
+### Parameters
+releaseRequest Object
+
+Parameter |Type | Mandatory | Default | Description
+------------ | ------------ | ------------ | ------------ | ------------
+smartMoneyCode|long|Y||The Unique 16digit Code
