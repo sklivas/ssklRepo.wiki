@@ -64,7 +64,11 @@ Success codes:
 * 422 Unprocessable Entry - A request to modify or create a resource failed due to a validation error
 * 500, 501, 502, 503, etc - An internal server error occured
 
-## Create
+### Download swagger 2 api definition  
+
+***
+## Operations
+* ## Create
 ## Redeem
 ## Lookup
 ## Release
