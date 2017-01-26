@@ -9,7 +9,7 @@
 * json object
 * In:Body
 * Schema
-
+>
 Parameter |Type | Mandatory | Default | Description
 ------------ | ------------ | ------------ | ------------ | ------------
 <sub>orderCode|<sub>long|<sub>Y||<sub>The return orderCode parameter of /create smartMoney api request method
