@@ -1,14 +1,18 @@
 **Note**: You need to specifically be granted access to this API call
 ## Request Information
 >POST /smartmoney
-* apllication/json
+* Consumes : apllication/json
+* Produces: Application/Json
 
 ### Parameters
-* createRequest json object
+> createRequest 
+* json object
+* In:Body
+* Schema
 
 Parameter |Type | Mandatory | Default | Description
 ------------ | ------------ | ------------ | ------------ | ------------
-type | String | N | Prepaid | * Prepaid : The Smart Money will be paid on Create * PostPaid : The Smart Money will be paid on Redemption (Only Merchants that have a specific role will be able to create * SmartMoney codes that allow their wallet to be debited on Redeem.)* OrderPaid:  An OrderCode is created and SmartMoney codes will be activated when paid.
+type | String | N | Prepaid | <sub>* Prepaid : The Smart Money will be paid on Create<br/> * PostPaid : The Smart Money will be paid on Redemption (Only Merchants that have a specific role will be able to create * SmartMoney codes that allow their wallet to be debited on Redeem.)* OrderPaid:  An OrderCode is created and SmartMoney codes will be activated when paid.</sub>
 smartMoney| Collection(CreateSmartMoney)| Y |  | Collection of CreateSmartMoney Objects
 debitWalletId| long| N | default Wallet will be debited| A valid WalledID of the Authenticated merchant or Reseller. If not specified, the default Wallet will be debited for creating the SmartMoney codes
 currency | string| N | The Merchant's default currency code. | The 3digit ISO code for currency.
