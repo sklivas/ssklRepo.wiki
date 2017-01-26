@@ -9,7 +9,7 @@
 * json object
 * In:Body
 * Schema
-
+>
 Parameter |Type | Mandatory | Default | Description
 ------------ | ------------ | ------------ | ------------ | ------------
 <sub>type | <sub>string</sub> | <sub>N | <sub>Prepaid | <sub>* Prepaid : The Smart Money will be paid on Create<br/> * PostPaid : The Smart Money will be paid on Redemption (Only Merchants that have a specific role will be able to create * SmartMoney codes that allow their wallet to be debited on Redeem.)* OrderPaid:  An OrderCode is created and SmartMoney codes will be activated when paid.</sub>
