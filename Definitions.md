@@ -69,10 +69,10 @@
 ***
 
 #RedeemFee
-Parameter |Type | Mandatory | Default | Description
+<sub>Parameter |<sub>Type | <sub>Mandatory | <sub>Default | <sub>Description
 ------------ | ------------ | ------------ | ------------ | ------------
-percent|int|N||A percentage of the SmartMoney's value that should be transferred as Fee (with a separate wallet to wallet transfer) from the target Wallet, to the Merchant that requested the redemption.
-amount|int|N||An amount that should be transferred as Fee (with a separate wallet to wallet transfer) from the target Wallet, to the Merchant that requested the redemption. The amount must always be less than the SmartMoney value.
-cap|int|N|If set, then the sum of FeePercent + FeeAmount should not exceed this value
-minimum|int|N||If set, then the sum of FeePercent + FeeAmount must be at least equal to this value
-destinationWalletId|long|N||If fees are set, this attribute specifies the Merchant's Walled ID that the amount should be credited to. If not set, the fee amount should be credited to the Merchant's default Wallet
+<sub>percent|<sub>int|<sub>N||<sub>A percentage of the SmartMoney's value that should be transferred as Fee (with a separate wallet to wallet transfer) from the target Wallet, to the Merchant that requested the redemption.
+<sub>amount|<sub>int|<sub>N||<sub>An amount that should be transferred as Fee (with a separate wallet to wallet transfer) from the target Wallet, to the Merchant that requested the redemption. The amount must always be less than the SmartMoney value.
+<sub>cap|<sub>int|<sub>N|<sub>If set, then the sum of FeePercent + FeeAmount should not exceed this value
+<sub>minimum|<sub>int|<sub>N||<sub>If set, then the sum of FeePercent + FeeAmount must be at least equal to this value
+<sub>destinationWalletId|<sub>long|<sub>N||<sub>If fees are set, this attribute specifies the Merchant's Walled ID that the amount should be credited to. If not set, the fee amount should be credited to the Merchant's default Wallet
