@@ -1,2 +1,1 @@
-* Definitions
-* * 1
+* **Definitions**
