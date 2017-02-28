@@ -28,38 +28,43 @@
 
 ***
 # Validation
-Parameter |Type | Mandatory | Default | Description
+<sub>Parameter |<sub>Type | <sub>Mandatory | <sub>Default | <sub>Description
 ------------ | ------------ | ------------ | ------------ | ------------
-validFrom|string(UTC datetime)|N|Now()|Starting Date that the Smart Money can be redeemed.UTC
-validTo|string(UTC datetime)|N|validFrom+6 months|End Date that the Smart Money can be redeemed.UTC
-days|Collection(int)|N|ALL|MONDAY, TUESDAY... etc. A SmartMoney code can be redeemed on these days. Multiple values allowed
-redeemAllowedTimeFrom|string(UTC datetime)|N||Start Time in UTC that Smart Money can be redeemed
-redeemAllowedTimeTo|string(UTC datetime)|N||End Time in UTC that Smart Money can be redeemed
-merchantCategories|Collection(string)|N||Comma delimited list of MCCs that a smart money code can be redeemed. If this attribute is not null, a SmartMoney code cannot be redeemed in a personal wallet. Makis Antypas Should it be derived from the assigned MerchantIDs? Nikiforos Ouranos Both attributes are optional. If No Target Mercnants are specified, this parameter allows a SM Code to be redeemed to every merchant of a specific (or multiple) category ie Gas Stations, Restaurants etc
-forProducts|Collection(String)|N||List of Product SKUs (Merchant specific). It will be validated upon redeem.
-allowedTo|Object([redeemAllowType](Definitions#redeemallowtype))|N||Multiple values of the following types: MerchantVat, MerchantID, PersonID, WalletID, MobileNumber that will set rules for valid accounts that a SmartMoney code can be redeemed.
-location|Object([geoFence](Definitions#geofence))|N||X, Y and Radius (in meters). Geo location attributes that a smart money code can be redeemed.
+<sub>validFrom|<sub>string(UTC datetime)|<sub>N|<sub>Now()|Starting Date that the Smart Money can be redeemed.UTC
+<sub>validTo|<sub>string(UTC datetime)|<sub>N|<sub>validFrom+6 months|End Date that the Smart Money can be redeemed.UTC
+<sub>days|<sub>Collection(int)|<sub>N|<sub>ALL|<sub>MONDAY, TUESDAY... etc. A SmartMoney code can be redeemed on these days. Multiple values allowed
+<sub>redeemAllowedTimeFrom|<sub>string(UTC time)|<sub>N||<sub>Start Time in UTC that Smart Money can be redeemed
+<sub>redeemAllowedTimeTo|<sub>string(UTC time)|<sub>N||<sub>End Time in UTC that Smart Money can be redeemed
+<sub>merchantCategories|<sub>Collection(string)|<sub>N||<sub>list of MCCs that a smart money code can be redeemed. If this attribute is not null, a SmartMoney code cannot be redeemed in a personal wallet. If No Target Mercnants are specified, this parameter allows a SM Code to be redeemed to every merchant of a specific (or multiple) category ie Gas Stations, Restaurants etc
+<sub>forProducts|<sub>Collection(String)|<sub>N||<sub>List of Product SKUs (Merchant specific). It will be validated upon redeem.
+<sub>allowedTo|<sub>Object([redeemAllowType](Definitions#redeemallowtype))|<sub>N||<sub>values of the following types: MerchantVat, MobileNumber that will set rules for valid accounts that a SmartMoney code can be redeemed.
+<sub>location|<sub>Object([geoFence](Definitions#geofence))|<sub>N||<sub>X, Y and Radius (in meters). Geo location attributes that a smart money code can be redeemed.
 
 
 ***
 #RedeemAllowType
-Parameter |Type | Mandatory | Default | Description
+<sub>Parameter |<sub>Type | <sub>Mandatory | <sub>Default | <sub>Description
 ------------ | ------------ | ------------ | ------------ | ------------
-merchantVat|Collection(string)|N|| List of Merchant Vat
-merchantId|Collection(GUID)|N||List of Merchant GUID
-personId|Collection(GUID)|N||List of Persons ID
-walletId|Collection(long)|N||List of Wallet ID
-mobileNumber|Collection(string)|N||List of Mobile
+<sub>merchantVat|<sub>Collection(string)|<sub>N|| <sub>List of Merchant Vat.If this value is specified then sm can redeem only in this list of vats
+<sub>mobileNumber|<sub>Collection(string)|<sub>N||<sub>List of Mobile.If this value is specified then sm can redeem only in this list of mobiles
 
 
 ***
 
 #GeoFence
-Parameter |Type | Mandatory | Default | Description
+<sub>Parameter |<sub>Type | <sub>Mandatory | <sub>Default | <sub>Description
 ------------ | ------------ | ------------ | ------------ | ------------
-centreLatitude|number|N||Latitude of GeoFence centre
-centreLongitude|number|N||Longitude of GeoFence centre
-radius|int|N||Radious of GeoFence in meters
+<sub>centreLatitude|<sub>decimal|<sub>N||<sub>Latitude of GeoFence centre
+<sub>centreLongitude|<sub>decimal|<sub>N||<sub>Longitude of GeoFence centre
+<sub>radius|<sub>int|<sub>N||<sub>Radious of GeoFence in meters
+
+***
+#Location
+<sub>Parameter |<sub>Type | <sub>Mandatory | <sub>Default | <sub>Description
+------------ | ------------ | ------------ | ------------ | ------------
+<sub>latitude|<sub>decimal|<sub>N||<sub>Latitude
+<sub>longitude|<sub>decimal|<sub>N||<sub>Longitude
+
 
 ***
 
