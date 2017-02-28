@@ -12,18 +12,18 @@
 ***
 
 # SmartMoney
-Parameter |Type | Mandatory | Default | Description
+<sub>Parameter</sub> |<sub>Type | <sub>Mandatory | <sub>Default | <sub>Description
 ------------ | ------------ | ------------ | ------------ | ------------
-smartMoneyCode | long | Y ||The Unique 16digit Code (needs to include a check digit for client-side validation)
-type | string | Y ||**Prepaid**. The Smart Money will be paid on Create. **PostPaid** The Smart Money will be paid on Redemption (Only Merchants that have a specific role will be able to create SmartMoney codes that allow their wallet to be debited onedeem.) **OrderPaid:** An OrderCode is created and SmartMoney codes will be activated when paid.
-status|string|Y||AwaitingPayment,Active,Locked,Expired,Redeemed,Cancelled
-amount|int|Y||The amount in cents (amount in euros x 100).
-currency|string|Y||The 3digit ISO code for currency
-description|string|Y||A description for the SmartMoney code. It will appear in the wallet transaction description field upon redeem
-escrowAgent|string(GUID)|N||The Merchant ID that may act as an Escrow Agent. If this attribute is not null, the SmartMoney Code will require a release action before it can be redeemed.
-escrowStatus|string|N||Locked,Unlocked
-tags|string|N||Comma delimited list of tags
-validationRules|Object([validation](Definitions#validation))|N||Validation Rules that apply on smart money redeem
+<sub>smartMoneyCode | <sub>long | <sub>Y ||<sub>The Unique 16digit Code (needs to include a check digit for client-side validation)
+<sub>type | <sub>string | <sub>Y ||<sub>**Prepaid**. <sub>The Smart Money will be paid on Create. **PostPaid** The Smart Money will be paid on Redemption (Only Merchants that have a specific role will be able to create SmartMoney codes that allow their wallet to be debited onedeem.) **OrderPaid:** An OrderCode is created and SmartMoney codes will be activated when paid.
+<sub>status|<sub>string|<sub>Y||<sub>Pending,Active,Locked,Expired,Redeemed,Cancelled
+<sub>amount|<sub>int|<sub>Y||<sub>The amount in cents (amount in euros x 100).
+<sub>currency|<sub>string|<sub>Y||<sub>The 3digit ISO code for currency
+<sub>description|<sub>string|<sub>Y||<sub>A description for the SmartMoney code. It will appear in the wallet transaction description field upon redeem
+<sub>escrowAgent|<sub>string(GUID)|N||<sub>The Merchant ID that may act as an Escrow Agent. If this attribute is not null, the SmartMoney Code will require a release action before it can be redeemed.
+<sub>escrowStatus|<sub>string|<sub>N||<sub>Locked,Unlocked
+<sub>tags|<sub>Collection(string)|<sub>N||<sub>Comma delimited list of tags
+<sub>validationRules|<sub>Object([validation](Definitions#validation))|<sub>N||<sub>Validation Rules that apply on smart money redeem
 
 
 ***
