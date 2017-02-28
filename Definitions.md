@@ -2,11 +2,11 @@
 
 <sub>Parameter</sub> |<sub>Type</sub> | <sub>Mandatory</sub> | <sub>Default</sub> | <sub>Description</sub>
 ------------ | ------------ | ------------ | ------------ | ------------
-<sub>amount|<sub>int|<sub>Y||<sub>The amount of each Smart Money in cents (amount in euros x 100).</sub> 
+<sub>amount|<sub>long|<sub>Y||<sub>The amount of each Smart Money in cents (amount in euros x 100).</sub> 
 <sub>quantity|<sub>int|<sub>N|<sub>1|<sub>The quantity of Smart Money Objects to create</sub>
 <sub>description|<sub>string|<sub>Y||<sub>A description for the SmartMoney code. It will appear in the wallet transaction description field upon redeem</sub>
 <sub>escrowAgent|<sub>string(GUID)|<sub>N||<sub>The Merchant ID that may act as an Escrow Agent. If this attribute is not null, the SmartMoney Code will require a release action before it can be redeemed.</sub>
-<sub>tags|<sub>string|<sub>N||<sub>Comma delimited list of tags</sub>
+<sub>tags|<sub>Collection(string)|<sub>N||<sub>list of tags</sub>
 <sub>validationRules|<sub>Object([validation](Definitions#validation))|<sub>N||<sub>Validation Rules that apply on smart money redeem</sub>
 
 
