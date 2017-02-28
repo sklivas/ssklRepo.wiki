@@ -10,6 +10,9 @@
 * required
 * The Unique 16digit Code
 
-## Response Information
-* 200 OK 
-* (object)smartMoney
+## Responses
+>200 OK
+* (object) smartMoney
+
+>400
+* error Message
