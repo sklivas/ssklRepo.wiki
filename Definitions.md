@@ -15,7 +15,7 @@
 # SmartMoneyResponse
 <sub>Parameter</sub> |<sub>Type | <sub>Mandatory | <sub>Default | <sub>Description
 ------------ | ------------ | ------------ | ------------ | ------------
-<sub>type | <sub>string | <sub>Y ||<sub>**Prepaid**. <sub>The Smart Money will be paid on Create. **PostPaid** The Smart Money will be paid on Redemption (Only Merchants that have a specific role will be able to create SmartMoney codes that allow their wallet to be debited onedeem.) **OrderPaid:** An OrderCode is created and SmartMoney codes will be activated when paid.
+<sub>type | <sub>string | <sub>Y ||<sub>**Prepaid**. The Smart Money will be paid on Create. **PostPaid**. The Smart Money will be paid on Redemption (Only Merchants that have a specific role will be able to create SmartMoney codes that allow their wallet to be debited onedeem.) 
 <sub>status|<sub>string|<sub>Y||<sub>Pending,Active,Locked,Expired,Redeemed,Cancelled
 <sub>amount|<sub>long|<sub>Y||<sub>The amount in cents (amount in euros x 100).
 <sub>currency|<sub>string|<sub>Y||<sub>The 3digit ISO code for currency
@@ -33,7 +33,7 @@
 <sub>Parameter</sub> |<sub>Type | <sub>Mandatory | <sub>Default | <sub>Description
 ------------ | ------------ | ------------ | ------------ | ------------
 <sub>smartMoneyCode | <sub>long | <sub>Y ||<sub>The Unique 16digit Code (needs to include a check digit for client-side validation)
-<sub>type | <sub>string | <sub>Y ||<sub>**Prepaid**. <sub>The Smart Money will be paid on Create. **PostPaid** The Smart Money will be paid on Redemption (Only Merchants that have a specific role will be able to create SmartMoney codes that allow their wallet to be debited onedeem.) **OrderPaid:** An OrderCode is created and SmartMoney codes will be activated when paid.
+<sub>type | <sub>string | <sub>Y ||<sub>**Prepaid**. <sub>The Smart Money will be paid on Create. **PostPaid** The Smart Money will be paid on Redemption (Only Merchants that have a specific role will be able to create SmartMoney codes that allow their wallet to be debited onedeem.) 
 <sub>status|<sub>string|<sub>Y||<sub>Pending,Active,Locked,Expired,Redeemed,Cancelled
 <sub>amount|<sub>long|<sub>Y||<sub>The amount in cents (amount in euros x 100).
 <sub>currency|<sub>string|<sub>Y||<sub>The 3digit ISO code for currency
