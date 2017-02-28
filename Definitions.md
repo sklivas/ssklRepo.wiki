@@ -12,7 +12,7 @@
 
 ***
 
-# SmartMoneyResponse
+# smartMoneyResponse
 <sub>Parameter</sub> |<sub>Type | <sub>Mandatory | <sub>Default | <sub>Description
 ------------ | ------------ | ------------ | ------------ | ------------
 <sub>type | <sub>string | <sub>Y ||<sub>**Prepaid**. The Smart Money will be paid on Create. **PostPaid**. The Smart Money will be paid on Redemption (Only Merchants that have a specific role will be able to create SmartMoney codes that allow their wallet to be debited onedeem.) 
@@ -29,7 +29,7 @@
 
 ***
 
-# SmartMoney
+# smartMoney
 <sub>Parameter</sub> |<sub>Type | <sub>Mandatory | <sub>Default | <sub>Description
 ------------ | ------------ | ------------ | ------------ | ------------
 <sub>smartMoneyCode | <sub>long | <sub>Y ||<sub>The Unique 16digit Code (needs to include a check digit for client-side validation)
@@ -45,14 +45,15 @@
 
 
 ***
-# Validation
+# validation
 <sub>Parameter |<sub>Type | <sub>Mandatory | <sub>Default | <sub>Description
 ------------ | ------------ | ------------ | ------------ | ------------
-<sub>validFrom|<sub>string(UTC datetime)|<sub>N|<sub>Now()|Starting Date that the Smart Money can be redeemed.UTC
-<sub>validTo|<sub>string(UTC datetime)|<sub>N|<sub>validFrom+6 months|End Date that the Smart Money can be redeemed.UTC
+<sub>validFrom|<sub>string(UTC datetime)|<sub>N|<sub>Now()|<sub>Starting Date that the Smart Money can be redeemed.Datetime in UTC
+<sub>validTo|<sub>string(UTC datetime)|<sub>N|<sub>validFrom+6 months|<sub>End Date that the Smart Money can be redeemed.Datetime in UTC
 <sub>days|<sub>Collection(int)|<sub>N|<sub>ALL|<sub>MONDAY, TUESDAY... etc. A SmartMoney code can be redeemed on these days. Multiple values allowed
 <sub>redeemAllowedTimeFrom|<sub>string(UTC time)|<sub>N||<sub>Start Time in UTC that Smart Money can be redeemed
 <sub>redeemAllowedTimeTo|<sub>string(UTC time)|<sub>N||<sub>End Time in UTC that Smart Money can be redeemed
+<sub>allowPayoutToCard|<sub>bool|<sub>False||<sub>Flag that specifies if the coupon is allowed to be redeemed as a payout to a card
 <sub>merchantCategories|<sub>Collection(string)|<sub>N||<sub>list of MCCs that a smart money code can be redeemed. If this attribute is not null, a SmartMoney code cannot be redeemed in a personal wallet. If No Target Mercnants are specified, this parameter allows a SM Code to be redeemed to every merchant of a specific (or multiple) category ie Gas Stations, Restaurants etc
 <sub>forProducts|<sub>Collection(String)|<sub>N||<sub>List of Product SKUs (Merchant specific). It will be validated upon redeem.
 <sub>allowedTo|<sub>Object([redeemAllowType](Definitions#redeemallowtype))|<sub>N||<sub>values of the following types: MerchantVat, MobileNumber that will set rules for valid accounts that a SmartMoney code can be redeemed.
