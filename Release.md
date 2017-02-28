@@ -1,19 +1,22 @@
 **Note**: You need to specifically be granted access to this API call
 ## Request Information
->PUT /smartmoney
+>PUT /smartmoney/{smartmoneycode}
 * apllication/json
 
 ### Parameters
-releaseRequest Object
+> smartmoneycode
+* in: path
+* type : string
+* required
+* The Unique 16digit Code 
 
-Parameter |Type | Mandatory | Default | Description
------------- | ------------ | ------------ | ------------ | ------------
-smartMoneyCode|long|Y||The Unique 16digit Code
+## Responses
+>200 OK
+* (object) smartMoney
 
-### Sample Request
-```
-{"smartMoneyCode": 7484687425465478}
-```
+>400
+* error Message
+
 ### Sample Response
 ```
 {
@@ -43,7 +46,7 @@ smartMoneyCode|long|Y||The Unique 16digit Code
     },
     "location": null
   },
-  "status": "Redeemed",
+  "status": "Released",
   "currency": "EUR"
 }
 ```
