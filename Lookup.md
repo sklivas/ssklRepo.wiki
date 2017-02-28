@@ -9,3 +9,11 @@
 * type : string
 * required
 * The Unique 16digit Code 
+
+
+## Responses
+>200 OK
+* (object) smartMoney
+
+>400
+* error Message
